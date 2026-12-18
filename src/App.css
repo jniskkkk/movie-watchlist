@@ -1,6 +1,6 @@
 button:hover,
 .menu a:hover {
-  background: #a0baa3;
+  background: #efefef;
   box-shadow: 0 6px 16px rgba(0, 168, 255, 0.5);
 }
 
@@ -10,7 +10,7 @@ button:hover {
 
 button:active,
 .menu a:active {
-  background: #0b3d91;
+  background: #85a0ce;
   transform: scale(0.9);
   box-shadow: none;
 }
@@ -20,7 +20,7 @@ button:active,
 }
 
 .movie-grid > div:active {
-  border-color: #36b7b9;
+  border-color: #9bbfb9;
   background: #2a2a44;
 }
 :root {
@@ -29,7 +29,7 @@ button:active,
 }
 
 @keyframes fadeUp {
-  from { opacity: 0; transform: translateY(20px); }
+  from { opacity: 5; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
@@ -56,7 +56,7 @@ button {
   border: none;
   border-radius: 8px;
   background: var(--primary);
-  color: zz#0f0d0d08;
+  color: zz#1ce6e308;
   cursor: pointer;
   transition: background 0.2s, transform 0.2s;
 }
@@ -76,7 +76,7 @@ button.selected { background: #00875f; }
 }
 
 .menu {
-  display: flex;
+  display: space-between ;
   flex-direction: column;
   max-width: 260px;
   margin: 8px auto;
@@ -126,8 +126,8 @@ input:focus {
   overflow: hidden;
   border: 1px solid #333;
   border-radius: 14px;
-  background: #1f1f2b;
-  color: #eee;
+  background: #aeafb5;
+  color: #8f167b;
   animation: fadeUp 0.5s ease backwards;
   transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
 }
